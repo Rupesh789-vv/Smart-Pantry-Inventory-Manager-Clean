@@ -1,0 +1,9 @@
+backend/target/
+*.mv.db
+*.trace.db
+*.lock.db
+*.class
+*.log
+.env
+.env.*
+!.env.example
